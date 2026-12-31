@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#8e0f3f">
+  <title>For My Billu ❤</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Kalam:wght@300;400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hearts" aria-hidden="true"></div>
+
+  <!-- Password -->
+  <section id="lock" class="screen active">
+    <form id="lockForm" class="card" autocomplete="off">
+      <div class="big-heart">❤</div>
+      <h1 class="script">For My Billu</h1>
+      <p class="hint">Hint: Our day of first getting connected</p>
+      <input id="password" type="password" inputmode="numeric" maxlength="8" placeholder="DDMMYYYY" aria-label="Password">
+      <button type="submit" class="btn">Open ❤</button>
+      <p id="lockError" class="error" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- Page 1: Thank you -->
+  <section id="thanks" class="screen">
+    <div class="card wide">
+      <svg class="couple" viewBox="0 0 260 130" role="img" aria-label="A penguin and a cat with a heart between them">
+        <!-- Pengu -->
+        <g class="bob">
+          <ellipse cx="58" cy="72" rx="36" ry="48" fill="#22243a"/>
+          <ellipse cx="60" cy="83" rx="25" ry="34" fill="#fff"/>
+          <circle cx="48" cy="50" r="10" fill="#fff"/><circle cx="72" cy="50" r="10" fill="#fff"/>
+          <circle cx="50" cy="51" r="4" fill="#22243a"/><circle cx="70" cy="51" r="4" fill="#22243a"/>
+          <path d="M50 61 L70 61 L60 71 Z" fill="#ffa62b"/>
+          <ellipse cx="45" cy="120" rx="13" ry="6" fill="#ffa62b"/><ellipse cx="73" cy="120" rx="13" ry="6" fill="#ffa62b"/>
+          <circle cx="37" cy="66" r="5" fill="#ff8fab" opacity=".7"/><circle cx="82" cy="66" r="5" fill="#ff8fab" opacity=".7"/>
+        </g>
+        <path class="pulse" d="M130 78 C112 66 110 58 110 52 C110 40 126 38 130 49 C134 38 150 40 150 52 C150 58 148 66 130 78Z" fill="#e8134f"/>
+        <!-- Billu -->
+        <g class="bob delay">
+          <path d="M228 108 C256 104 252 72 240 74" fill="none" stroke="#f4a259" stroke-width="10" stroke-linecap="round"/>
+          <ellipse cx="200" cy="96" rx="30" ry="28" fill="#f4a259"/>
+          <path d="M172 42 L174 10 L196 30 Z M228 42 L226 10 L204 30 Z" fill="#f4a259"/>
+          <circle cx="200" cy="56" r="31" fill="#f4a259"/>
+          <ellipse cx="200" cy="102" rx="17" ry="19" fill="#fff1dc"/>
+          <path d="M184 52 q6 -8 12 0 M204 52 q6 -8 12 0" fill="none" stroke="#3a2418" stroke-width="3" stroke-linecap="round"/>
+          <path d="M196 62 L204 62 L200 67 Z" fill="#e8134f"/>
+          <path d="M200 67 q-5 7 -10 2 M200 67 q5 7 10 2" fill="none" stroke="#3a2418" stroke-width="2" stroke-linecap="round"/>
+          <path d="M178 62 L160 58 M178 68 L161 71 M222 62 L240 58 M222 68 L239 71" stroke="#3a2418" stroke-width="1.5" stroke-linecap="round"/>
+          <ellipse cx="188" cy="122" rx="10" ry="6" fill="#fff1dc"/><ellipse cx="212" cy="122" rx="10" ry="6" fill="#fff1dc"/>
+        </g>
+      </svg>
+
+      <h1 class="script reveal">Thank You, Billu</h1>
+      <p class="reveal">Thank you for each and every moment that we spent together in <strong>2026</strong>.</p>
+      <p class="reveal">Thank you for all the ups and downs, where we held each other.</p>
+      <p class="reveal">And now, let's move together into the new journey of the new year.</p>
+      <p class="sign script reveal">— your Pengu 🐧</p>
+      <button class="btn reveal" data-next="wish">Next Surprise ❤</button>
+    </div>
+  </section>
+
+  <!-- Page 2: Happy New Year -->
+  <section id="wish" class="screen">
+    <div class="center">
+      <svg class="heart" viewBox="0 0 500 460" role="img" aria-label="Happy New Year My Love">
+        <defs>
+          <linearGradient id="heartFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ff4d7d"/>
+            <stop offset="1" stop-color="#a80f3d"/>
+          </linearGradient>
+        </defs>
+        <path class="heart-shape" d="M250 440C60 320 10 232 10 146C10 72 68 20 140 20C192 20 232 50 250 92C268 50 308 20 360 20C432 20 490 72 490 146C490 232 440 320 250 440Z" fill="url(#heartFill)" stroke="#ffd9a0" stroke-width="6"/>
+        <text class="typed" x="250" y="185" data-text="Happy New Year"></text>
+        <text class="typed" x="250" y="270" data-text="My Love"></text>
+      </svg>
+      <button class="btn later" data-next="memories">Next Surprise ❤</button>
+    </div>
+  </section>
+
+  <!-- Page 3: Memories -->
+  <section id="memories" class="screen">
+    <h1 id="dumpTitle" class="script">Memories Dump</h1>
+    <div id="slideshow" hidden>
+      <div id="stage"></div>
+      <p id="counter"></p>
+      <p id="tapHint" class="touch">👆 Touch to see more such memories</p>
+    </div>
+    <div id="memoriesEnd" class="center" hidden>
+      <h2 class="script">…and many more to come ❤</h2>
+      <button class="btn" data-next="letterPage">Next Surprise ❤</button>
+      <button class="btn ghost" id="replay">Watch again</button>
+    </div>
+  </section>
+
+  <!-- Page 4: Letter -->
+  <section id="letterPage" class="screen">
+    <div id="mail" class="center">
+      <h2 class="script">You've got a letter</h2>
+      <button id="postbox" aria-label="Touch to open the letter">
+        <svg viewBox="0 0 220 320">
+          <ellipse cx="110" cy="306" rx="92" ry="11" fill="rgba(0,0,0,.25)"/>
+          <rect x="42" y="272" width="136" height="32" rx="6" fill="#2b1620"/>
+          <rect x="52" y="78" width="116" height="198" fill="#c1121f"/>
+          <rect x="62" y="78" width="14" height="198" fill="#fff" opacity=".18"/>
+          <path d="M40 80 C40 2 180 2 180 80 Z" fill="#9d0b18"/>
+          <rect x="34" y="74" width="152" height="18" rx="8" fill="#ffd27a"/>
+          <rect x="70" y="116" width="80" height="13" rx="6" fill="#2b1620"/>
+          <rect x="68" y="146" width="84" height="30" rx="5" fill="#fff6e6"/>
+          <text x="110" y="167" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="17" letter-spacing="3" fill="#9d0b18">POST</text>
+          <path d="M110 240 C86 224 80 214 80 205 C80 190 102 186 110 201 C118 186 140 190 140 205 C140 214 134 224 110 240Z" fill="#ffd27a"/>
+        </svg>
+        <span id="envelope">💌</span>
+      </button>
+      <button type="button" id="openLetter" class="touch">Touch to open the letter</button>
+    </div>
+
+    <article id="letter" hidden>
+      <p class="greeting">Happy New Year, Debomita, my love.</p>
+      <p>The previous year, 2026, was the best year, as it was the first time we spent a total of 365 days together. I can definitely tell you that each and every day we spent together was like magic: every morning, every new beginning, every new challenge, every new moment of love that we shared. I can't even tell you how much I really like that.</p>
+      <p>Yeah, I know there were some differences of thought between us, but at the end of the day, we managed to bring it all in line and gave love the first priority throughout the entire previous year.</p>
+      <p>In all my ups and downs, I have seen you there. I tried to be there with you through all your ups and downs too, and I promise you, I will be trying to become a better man in this New Year. I'll take it up as a resolution.</p>
+      <p>Hopefully, the New Year brings a lot of prosperity and success into your life. May God bless you and your family with all good health.</p>
+      <p>And this year, we know that we need to come up with something really big. I hope you will always be there with me, holding my hand, as you have done before. We know how to make things work out. We just need to be together and be there for each other. We will be able to manage our family, our finances and everything.</p>
+      <p>I love you a lot, and in this way, your Penguin will keep loving you throughout this entire life.</p>
+      <p>Happy New Year, my love. Happy New Year.</p>
+      <p class="signature script">Forever yours,<br>Pengu 🐧❤</p>
+      <button type="button" class="btn" data-next="finale">Next Surprise ❤</button>
+    </article>
+  </section>
+
+  <!-- Page 5: the CD player -->
+  <section id="finale" class="screen">
+    <div class="player">
+      <div class="cd">
+        <div class="disc">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <path id="ring" fill="none" d="M26 100a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/>
+            <text><textPath href="#ring" textLength="455">Pengu ❤ Billu · Happy New Year, my love ·</textPath></text>
+          </svg>
+        </div>
+        <img id="discPhoto" alt="Us">
+      </div>
+      <div class="player-info">
+        <h2 class="script">One Last Surprise</h2>
+        <p id="finaleNote"></p>
+        <div class="equalizer" aria-hidden="true"></div>
+        <div class="progress"><div id="progressBar"></div></div>
+        <p id="time">0:00</p>
+        <button type="button" id="playPause" class="btn" aria-label="Play or pause">▶</button>
+        <button type="button" id="restart" class="btn ghost">↺ Start from the beginning</button>
+      </div>
+    </div>
+  </section>
+
+  <button id="sound" hidden aria-label="Sound on or off">🔊</button>
+
+  <audio id="wishAudio" src="assets/audio/wish.m4a" preload="auto"></audio>
+  <audio id="memoriesAudio" src="assets/audio/memories.mp3" preload="auto" loop></audio>
+
+  <audio id="endAudio" src="assets/audio/end.m4a" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
